@@ -206,11 +206,7 @@ def build_front_matter(fields, tag):
         lines.append(f"lastmod: {lastmod}")
 
     tags = [t for t in parse_tw_list(fields.get("tags", "")) if t != tag]
-    if tags:
-        lines.append("tags:")
-        lines.extend(f"  - {yaml_str(t)}" for t in tags)
-    else:
-        lines.append("tags: []")
+    lines.append(f"tags: [{', '.join(yaml_str(t) for t in tags)}]")
 
     for name, value in fields.items():
         if name in HANDLED_FIELDS or name in DROPPED_FIELDS:
