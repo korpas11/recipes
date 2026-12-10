@@ -3,7 +3,9 @@
 #   tag          the tag as written in the recipes' `tags` (front matter)
 #   title        box heading and category page title (default: the tag)
 #   description  short text shown on the box (on hover) and on the category page
-#   image        image path under static/ (default: a Phantom placeholder)
+#   image        picture path under assets/, e.g. images/categories/soup.jpg
+#                (any size or shape: Hugo crops it to a centred 800x720;
+#                default: a Phantom placeholder)
 #
 # Tags that are not listed here get no box (their tag page still exists).
 # Pages that carry none of these tags are collected in the "Other" box,

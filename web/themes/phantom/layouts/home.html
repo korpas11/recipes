@@ -7,7 +7,7 @@
 	{{- range partialCached "boxes.html" . }}
 	<article class="{{ .style }}">
 		<span class="image">
-			<img src="{{ .image | relURL }}" alt="" />
+			<img src="{{ .image }}" alt="" />
 		</span>
 		<a href="{{ .url }}">
 			<h2>{{ .title }}</h2>

@@ -32,12 +32,28 @@
   {{- end -}}
 {{- end -}}
 
-{{- /* Fill in Phantom's rotating colour styles and placeholder images. */ -}}
+{{- /*
+  Fill in Phantom's rotating colour styles, and turn each image (a path under
+  assets/, or a placeholder) into the same 800x720 crop (height 10% less than width,
+  close to Phantom's own pictures) so all boxes line up.
+*/ -}}
+{{- $size := "800x720" -}}
 {{- $result := slice -}}
 {{- range $i, $b := $boxes -}}
+  {{- $placeholder := printf "images/pic%02d.jpg" (add (mod $i 12) 1) -}}
+  {{- $img := resources.Get $placeholder -}}
+  {{- with $b.image -}}
+    {{- with resources.Get . -}}
+      {{- $img = . -}}
+    {{- else -}}
+      {{- warnf (printf "categories.yaml: image %q not found under assets/, using a placeholder" .) -}}
+    {{- end -}}
+  {{- end -}}
+  {{- /* Rotate phone photos upright (EXIF), then crop around the centre. */ -}}
+  {{- $img = ($img | images.Filter images.AutoOrient).Fill (printf "%s Center q85" $size) -}}
   {{- $result = $result | append (merge $b (dict
     "style" (printf "style%d" (add (mod $i 6) 1))
-    "image" ($b.image | default (printf "images/pic%02d.jpg" (add (mod $i 12) 1)))
+    "image" $img.RelPermalink
   )) -}}
 {{- end -}}
 {{- return $result -}}
