@@ -1,5 +1,6 @@
 {{ define "main" }}
-<h1>{{ partial "title.html" . }}</h1>
-{{ with partial "category.html" .Data.Term }}{{ with .description }}<p>{{ . }}</p>{{ end }}{{ end }}
+<h1>{{ .Title }}</h1>
+{{ with .Description }}<p>{{ . }}</p>{{ end }}
+{{ .Content }}
 {{ partial "page-list.html" .Pages }}
 {{ end }}

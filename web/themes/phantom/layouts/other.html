@@ -1,6 +1,6 @@
 {{ define "main" }}
-<h1>{{ hugo.Data.categories.other.title | default .Title }}</h1>
-{{ with hugo.Data.categories.other.description }}<p>{{ . }}</p>{{ end }}
+<h1>{{ .Title }}</h1>
+{{ with .Description }}<p>{{ . }}</p>{{ end }}
 {{ .Content }}
 {{ with partial "other-pages.html" . }}
 	{{ partial "page-list.html" . }}

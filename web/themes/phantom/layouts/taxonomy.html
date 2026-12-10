@@ -2,7 +2,7 @@
 <h1>{{ .Title }}</h1>
 <ul class="page-list">
 	{{- range .Pages.ByTitle }}
-	<li><a href="{{ .RelPermalink }}">{{ partial "title.html" . }}</a> ({{ len .Pages }})</li>
+	<li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a> ({{ len .Pages }})</li>
 	{{- end }}
 </ul>
 {{ end }}

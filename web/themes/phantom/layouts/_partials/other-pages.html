@@ -1,13 +1,11 @@
 {{- /*
-  Pages that carry none of the tags in the master list (data/categories.yaml).
-  Returns a slice of pages.
+  Pages that carry none of the category tags (tags with a folder under
+  pages/tags/). Returns a slice of pages.
 */ -}}
-{{- $listed := slice -}}
-{{- range hugo.Data.categories.boxes }}{{ $listed = $listed | append (lower .tag) }}{{ end -}}
 {{- $pages := slice -}}
 {{- range site.RegularPages -}}
-  {{- $inBox := false -}}
-  {{- range .Params.tags }}{{ if in $listed (lower .) }}{{ $inBox = true }}{{ end }}{{ end -}}
-  {{- if not $inBox }}{{ $pages = $pages | append . }}{{ end -}}
+  {{- $inCategory := false -}}
+  {{- range .GetTerms "tags" }}{{ if .File }}{{ $inCategory = true }}{{ end }}{{ end -}}
+  {{- if not $inCategory }}{{ $pages = $pages | append . }}{{ end -}}
 {{- end -}}
 {{- return $pages -}}

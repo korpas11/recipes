@@ -1,22 +1,6 @@
 {{ define "main" }}
 <header>
 	<h1>{{ .Title | default site.Title }}</h1>
-	{{ .Content }}
 </header>
-<section class="tiles">
-	{{- range partialCached "boxes.html" . }}
-	<article class="{{ .style }}">
-		<span class="image">
-			<img src="{{ .image }}" alt="" />
-		</span>
-		<a href="{{ .url }}">
-			<h2>{{ .title }}</h2>
-			<div class="content">
-				{{ with .description }}<p>{{ . }}</p>{{ end }}
-				<p>{{ .count }} {{ cond (eq .count 1) "recipe" "recipes" }}</p>
-			</div>
-		</a>
-	</article>
-	{{- end }}
-</section>
+{{ .Content }}
 {{ end }}

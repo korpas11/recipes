@@ -1,0 +1,11 @@
+{{- /*
+  The categories: tags that have their own folder, pages/tags/<tag>/_index.md.
+  Returns those tag pages in front-page order (weight, then title).
+*/ -}}
+{{- $cats := slice -}}
+{{- with site.GetPage "/tags" -}}
+  {{- range .Pages -}}
+    {{- if .File }}{{ $cats = $cats | append . }}{{ end -}}
+  {{- end -}}
+{{- end -}}
+{{- return (sort (sort $cats "Title") "Weight") -}}

@@ -3,7 +3,7 @@
 {{- with .GetTerms "tags" }}
 <ul class="tags">
 	{{- range . }}
-	<li><a href="{{ .RelPermalink }}">{{ partial "title.html" . }}</a></li>
+	<li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>
 	{{- end }}
 </ul>
 {{- end }}

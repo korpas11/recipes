@@ -1,59 +1,51 @@
 {{- /*
-  The front-page boxes: one per master-list entry (data/categories.yaml) that
-  has pages, plus "Other" while there are pages outside every category.
+  The front-page boxes: one per category (pages/tags/<tag>/_index.md) that
+  has pages, plus "Other" (pages/other/index.md) while there are pages
+  outside every category.
   Returns a slice of maps: title, description, url, image, count, style.
+
+  A box's picture is an image placed next to its _index.md (the first one,
+  or the file named in front matter `image:`); Hugo crops it to 800x720
+  (height 10% less than width, close to Phantom's own pictures) so all
+  boxes line up. Without one, a Phantom placeholder is used.
 */ -}}
-{{- $cfg := hugo.Data.categories -}}
-{{- $boxes := slice -}}
-{{- range $c := $cfg.boxes -}}
-  {{- with site.GetPage (printf "/tags/%s" (urlize $c.tag)) -}}
-    {{- $boxes = $boxes | append (dict
-      "title" ($c.title | default $c.tag)
-      "description" $c.description
-      "url" .RelPermalink
-      "image" $c.image
-      "count" (len .Pages)
-    ) -}}
+{{- $entries := slice -}}
+{{- range partial "categories.html" . -}}
+  {{- if .Pages -}}
+    {{- $entries = $entries | append (dict "page" . "count" (len .Pages)) -}}
   {{- else -}}
-    {{- warnf (printf "categories.yaml: no pages are tagged %q, so it gets no box" $c.tag) -}}
+    {{- warnf (printf "%s: no pages are tagged %q, so it gets no box" .File.Path .Data.Term) -}}
   {{- end -}}
 {{- end -}}
-
-{{- $other := partial "other-pages.html" . -}}
 {{- with site.GetPage "/other" -}}
-  {{- if $other -}}
-    {{- $boxes = $boxes | append (dict
-      "title" ($cfg.other.title | default .Title)
-      "description" $cfg.other.description
-      "url" .RelPermalink
-      "image" $cfg.other.image
-      "count" (len $other)
-    ) -}}
+  {{- with partial "other-pages.html" . -}}
+    {{- $entries = $entries | append (dict "page" (site.GetPage "/other") "count" (len .)) -}}
   {{- end -}}
 {{- end -}}
 
-{{- /*
-  Fill in Phantom's rotating colour styles, and turn each image (a path under
-  assets/, or a placeholder) into the same 800x720 crop (height 10% less than width,
-  close to Phantom's own pictures) so all boxes line up.
-*/ -}}
 {{- $size := "800x720" -}}
-{{- $result := slice -}}
-{{- range $i, $b := $boxes -}}
-  {{- $placeholder := printf "images/pic%02d.jpg" (add (mod $i 12) 1) -}}
-  {{- $img := resources.Get $placeholder -}}
-  {{- with $b.image -}}
-    {{- with resources.Get . -}}
+{{- $boxes := slice -}}
+{{- range $i, $e := $entries -}}
+  {{- $p := $e.page -}}
+  {{- $img := resources.Get (printf "images/pic%02d.jpg" (add (mod $i 12) 1)) -}}
+  {{- with $p.Params.image -}}
+    {{- with $p.Resources.Get . -}}
       {{- $img = . -}}
     {{- else -}}
-      {{- warnf (printf "categories.yaml: image %q not found under assets/, using a placeholder" .) -}}
+      {{- warnf (printf "%s: image %q not found next to it, using a placeholder" $p.File.Path .) -}}
     {{- end -}}
+  {{- else -}}
+    {{- with index ($p.Resources.ByType "image") 0 }}{{ $img = . }}{{ end -}}
   {{- end -}}
   {{- /* Rotate phone photos upright (EXIF), then crop around the centre. */ -}}
   {{- $img = ($img | images.Filter images.AutoOrient).Fill (printf "%s Center q85" $size) -}}
-  {{- $result = $result | append (merge $b (dict
-    "style" (printf "style%d" (add (mod $i 6) 1))
+  {{- $boxes = $boxes | append (dict
+    "title" $p.LinkTitle
+    "description" $p.Description
+    "url" $p.RelPermalink
     "image" $img.RelPermalink
-  )) -}}
+    "count" $e.count
+    "style" (printf "style%d" (add (mod $i 6) 1))
+  ) -}}
 {{- end -}}
-{{- return $result -}}
+{{- return $boxes -}}
