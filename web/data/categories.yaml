@@ -13,6 +13,7 @@ boxes:
   - tag: soup
     title: Soups
     description: Lentil, bean and vegetable soups, from bableves to miso.
+    image: images/categories/tuscan-white-bean-soup.jpg
   - tag: main
     title: Main dishes
     description: Curries, pastas, stews and other mains.
