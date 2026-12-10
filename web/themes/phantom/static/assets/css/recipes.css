@@ -52,3 +52,13 @@ p.updated {
 	font-size: 0.8em;
 	color: #a2a2a2;
 }
+
+/* "v" after vegan dishes in recipe lists. */
+ul.page-list abbr.vegan {
+	margin-left: 0.3em;
+	font-size: 0.8em;
+	font-weight: 700;
+	color: #2e8b57;
+	text-decoration: none;
+	cursor: help;
+}

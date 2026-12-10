@@ -2,5 +2,5 @@
 <h1>{{ .Title }}</h1>
 {{ with .Description }}<p>{{ . }}</p>{{ end }}
 {{ .Content }}
-{{ partial "page-list.html" .Pages }}
+{{ partial "page-list.html" (dict "pages" .Pages "page" .) }}
 {{ end }}

@@ -1,6 +1,14 @@
-{{- /* Alphabetical list of pages. Context: a page collection. */ -}}
+{{- /*
+  Alphabetical list of pages, with a "v" after the vegan ones (pages tagged
+  `vegan`); the mark is left out on the Vegan category page itself.
+  Context: dict "pages" (a page collection) and "page" (the current page).
+*/ -}}
+{{- $vegan := site.GetPage "/tags/vegan" -}}
+{{- $mark := and $vegan (ne $vegan .page) -}}
 <ul class="page-list">
-	{{- range sort . "Title" }}
-	<li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>
+	{{- range sort .pages "Title" }}
+	<li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
+		{{- if and $mark (in $vegan.Pages .) }} <abbr class="vegan" title="Vegan">v</abbr>{{ end -}}
+	</li>
 	{{- end }}
 </ul>

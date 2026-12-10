@@ -3,7 +3,7 @@
 {{ with .Description }}<p>{{ . }}</p>{{ end }}
 {{ .Content }}
 {{ with partial "other-pages.html" . }}
-	{{ partial "page-list.html" . }}
+	{{ partial "page-list.html" (dict "pages" . "page" $) }}
 {{ else }}
 	<p>Every page is in a category.</p>
 {{ end }}
