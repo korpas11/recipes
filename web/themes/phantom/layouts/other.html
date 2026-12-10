@@ -1,0 +1,10 @@
+{{ define "main" }}
+<h1>{{ site.Data.categories.other.title | default .Title }}</h1>
+{{ with site.Data.categories.other.description }}<p>{{ . }}</p>{{ end }}
+{{ .Content }}
+{{ with partial "other-pages.html" . }}
+	{{ partial "page-list.html" . }}
+{{ else }}
+	<p>Every page is in a category.</p>
+{{ end }}
+{{ end }}

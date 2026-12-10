@@ -1,0 +1,12 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+{{- with .GetTerms "tags" }}
+<ul class="tags">
+	{{- range . }}
+	<li><a href="{{ .RelPermalink }}">{{ partial "title.html" . }}</a></li>
+	{{- end }}
+</ul>
+{{- end }}
+{{ .Content }}
+<p class="updated">Last updated {{ .Lastmod | time.Format ":date_long" }}</p>
+{{ end }}

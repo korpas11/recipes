@@ -1,0 +1,35 @@
+<!DOCTYPE HTML>
+<!--
+	Phantom by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html lang="{{ site.Language.LanguageCode }}">
+	<head>
+		<title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ partial "title.html" . }} · {{ site.Title }}{{ end }}</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ site.Params.description }}{{ end }}" />
+		<link rel="stylesheet" href="{{ "assets/css/main.css" | relURL }}" />
+		<link rel="stylesheet" href="{{ "assets/css/recipes.css" | relURL }}" />
+		<noscript><link rel="stylesheet" href="{{ "assets/css/noscript.css" | relURL }}" /></noscript>
+	</head>
+	<body class="is-preload">
+		<div id="wrapper">
+			{{ partial "header.html" . }}
+			{{ partial "menu.html" . }}
+			<div id="main">
+				<div class="inner">
+					{{ block "main" . }}{{ end }}
+				</div>
+			</div>
+			{{ partial "footer.html" . }}
+		</div>
+
+		<script src="{{ "assets/js/jquery.min.js" | relURL }}"></script>
+		<script src="{{ "assets/js/browser.min.js" | relURL }}"></script>
+		<script src="{{ "assets/js/breakpoints.min.js" | relURL }}"></script>
+		<script src="{{ "assets/js/util.js" | relURL }}"></script>
+		<script src="{{ "assets/js/main.js" | relURL }}"></script>
+	</body>
+</html>

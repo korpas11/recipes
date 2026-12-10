@@ -1,0 +1,43 @@
+{{- /*
+  The front-page boxes: one per master-list entry (data/categories.yaml) that
+  has pages, plus "Other" while there are pages outside every category.
+  Returns a slice of maps: title, description, url, image, count, style.
+*/ -}}
+{{- $cfg := site.Data.categories -}}
+{{- $boxes := slice -}}
+{{- range $c := $cfg.boxes -}}
+  {{- with site.GetPage (printf "/tags/%s" (urlize $c.tag)) -}}
+    {{- $boxes = $boxes | append (dict
+      "title" ($c.title | default $c.tag)
+      "description" $c.description
+      "url" .RelPermalink
+      "image" $c.image
+      "count" (len .Pages)
+    ) -}}
+  {{- else -}}
+    {{- warnf (printf "categories.yaml: no pages are tagged %q, so it gets no box" $c.tag) -}}
+  {{- end -}}
+{{- end -}}
+
+{{- $other := partial "other-pages.html" . -}}
+{{- with site.GetPage "/other" -}}
+  {{- if $other -}}
+    {{- $boxes = $boxes | append (dict
+      "title" ($cfg.other.title | default .Title)
+      "description" $cfg.other.description
+      "url" .RelPermalink
+      "image" $cfg.other.image
+      "count" (len $other)
+    ) -}}
+  {{- end -}}
+{{- end -}}
+
+{{- /* Fill in Phantom's rotating colour styles and placeholder images. */ -}}
+{{- $result := slice -}}
+{{- range $i, $b := $boxes -}}
+  {{- $result = $result | append (merge $b (dict
+    "style" (printf "style%d" (add (mod $i 6) 1))
+    "image" ($b.image | default (printf "images/pic%02d.jpg" (add (mod $i 12) 1)))
+  )) -}}
+{{- end -}}
+{{- return $result -}}

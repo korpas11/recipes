@@ -1,0 +1,10 @@
+{{- /*
+  Display title of a page. Tag pages use their title from the master list
+  (data/categories.yaml) when they are listed there.
+  Context: a page. Returns a string.
+*/ -}}
+{{- $title := .Title -}}
+{{- if eq .Kind "term" -}}
+  {{- with partial "category.html" .Data.Term }}{{ $title = .title | default $title }}{{ end -}}
+{{- end -}}
+{{- return $title -}}

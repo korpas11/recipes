@@ -1,0 +1,12 @@
+<nav id="menu">
+	<h2>Menu</h2>
+	<ul>
+		<li><a href="{{ "" | relURL }}">Home</a></li>
+		{{- with site.GetPage "/recipes" }}
+		<li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>
+		{{- end }}
+		{{- range partialCached "boxes.html" . }}
+		<li><a href="{{ .url }}">{{ .title }}</a></li>
+		{{- end }}
+	</ul>
+</nav>

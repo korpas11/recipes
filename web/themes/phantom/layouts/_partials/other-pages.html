@@ -1,0 +1,13 @@
+{{- /*
+  Pages that carry none of the tags in the master list (data/categories.yaml).
+  Returns a slice of pages.
+*/ -}}
+{{- $listed := slice -}}
+{{- range site.Data.categories.boxes }}{{ $listed = $listed | append (lower .tag) }}{{ end -}}
+{{- $pages := slice -}}
+{{- range site.RegularPages -}}
+  {{- $inBox := false -}}
+  {{- range .Params.tags }}{{ if in $listed (lower .) }}{{ $inBox = true }}{{ end }}{{ end -}}
+  {{- if not $inBox }}{{ $pages = $pages | append . }}{{ end -}}
+{{- end -}}
+{{- return $pages -}}

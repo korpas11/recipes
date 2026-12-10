@@ -1,0 +1,30 @@
+# Site root. "/" works for local development (`hugo server` ignores it anyway).
+# Once hosting is decided, set the real URL here, or pass it at build time:
+#   hugo --baseURL https://example.org/recipes/
+#   HUGO_BASEURL=https://example.org/ hugo
+baseURL = "/"
+languageCode = "en"
+title = "Recipes"
+theme = "phantom"
+
+# Only the tags taxonomy (drops Hugo's default "categories" taxonomy).
+[taxonomies]
+  tag = "tags"
+
+# content/ is the tw2hugo.py output and is treated as disposable;
+# hand-written site pages (home intro, All recipes, Other) live in pages/.
+[[module.mounts]]
+  source = "content"
+  target = "content"
+[[module.mounts]]
+  source = "pages"
+  target = "content"
+
+[markup.goldmark.renderHooks.link]
+  # Resolve links like [Cooking chickpeas](cooking-chickpeas.md) to page URLs.
+  # (Hugo >= 0.148; older versions used enableDefault = true.)
+  useEmbedded = "fallback"
+
+[params]
+  description = "A growing collection of recipes."
+  copyright = "Recipes collection"

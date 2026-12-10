@@ -1,0 +1,39 @@
+/* Recipe-site additions on top of Phantom's main.css. */
+
+/* Footer: only the copyright line remains (no contact form). */
+#footer {
+	padding: 3em 0;
+}
+#footer > .inner .copyright {
+	margin-top: 0;
+}
+
+/* Tags under a recipe title. */
+ul.tags {
+	list-style: none;
+	padding: 0;
+	margin: -1em 0 2em 0;
+}
+ul.tags li {
+	display: inline-block;
+	padding: 0;
+	margin: 0 0.5em 0.5em 0;
+}
+ul.tags a {
+	display: inline-block;
+	padding: 0.1em 0.8em;
+	border: solid 1px #c9c9c9;
+	border-radius: 1em;
+	font-size: 0.8em;
+}
+
+/* Alphabetical page lists. */
+ul.page-list li {
+	padding-left: 0.25em;
+}
+
+p.updated {
+	margin-top: 3em;
+	font-size: 0.8em;
+	color: #a2a2a2;
+}

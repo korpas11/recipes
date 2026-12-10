@@ -1,0 +1,49 @@
+# Master list of categories: one front-page box per entry, in this order.
+#
+#   tag          the tag as written in the recipes' `tags` (front matter)
+#   title        box heading and category page title (default: the tag)
+#   description  short text shown on the box (on hover) and on the category page
+#   image        image path under static/ (default: a Phantom placeholder)
+#
+# Tags that are not listed here get no box (their tag page still exists).
+# Pages that carry none of these tags are collected in the "Other" box,
+# which only appears while it is non-empty.
+
+boxes:
+  - tag: soup
+    title: Soups
+    description: Lentil, bean and vegetable soups, from bableves to miso.
+  - tag: main
+    title: Main dishes
+    description: Curries, pastas, stews and other mains.
+  - tag: side
+    title: Sides
+    description: Rice, cabbage and other things to serve alongside.
+  - tag: salad
+    title: Salads
+    description: Fresh, cold dishes.
+  - tag: breakfast
+    title: Breakfast
+    description: Good ways to start the day.
+  - tag: sauce
+    title: Sauces & dips
+    description: Pestos, pasta sauces, hummus and friends.
+  - tag: vegan
+    title: Vegan
+    description: Everything plant-based.
+  - tag: hungarian
+    title: Hungarian
+    description: Magyar konyha – főzelék, tészta, bableves.
+  - tag: technique
+    title: Basics & techniques
+    description: Cooking beans, rice and tofu; homemade staples.
+  - tag: spice-mix
+    title: Spice mixes
+    description: Blends to mix ahead and keep in the pantry.
+  - tag: notes
+    title: Notes & lists
+    description: Shopping list, recipes to try, product tips.
+
+other:
+  title: Other
+  description: Pages not (yet) in any of the categories.

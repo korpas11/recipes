@@ -1,0 +1,6 @@
+{{- /* Alphabetical list of pages. Context: a page collection. */ -}}
+<ul class="page-list">
+	{{- range sort . "Title" }}
+	<li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>
+	{{- end }}
+</ul>
