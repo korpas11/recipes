@@ -21,7 +21,8 @@ Source
 ## Preparation
 
 1. Cover beans with water and **soak 8 hours** or overnight.
-2. Add the soaked, drained beans to a large pot along with **10 cups fresh water** and **bay leaves** (if using).<br>*Other aromatics such as onion, garlic, or herbs can also be added.*
+2. Add the soaked, drained beans to a large pot along with **10 cups fresh water** and **bay leaves** (if using). \
+   *Other aromatics such as onion, garlic, or herbs can also be added.*
 3. Bring to a boil over high heat, then reduce heat to low and simmer.
 4. Partially cover pot with lid, leaving a small vent for steam to escape.
 5. Cook 45 minutes to 1 1⁄2 hours until beans are tender, stirring occasionally.
