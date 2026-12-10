@@ -4,7 +4,7 @@
 */ -}}
 {{- $tag := lower . -}}
 {{- $found := false -}}
-{{- range site.Data.categories.boxes -}}
+{{- range hugo.Data.categories.boxes -}}
   {{- if eq (lower .tag) $tag }}{{ $found = . }}{{ end -}}
 {{- end -}}
 {{- return $found -}}

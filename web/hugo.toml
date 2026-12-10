@@ -3,7 +3,7 @@
 #   hugo --baseURL https://example.org/recipes/
 #   HUGO_BASEURL=https://example.org/ hugo
 baseURL = "/"
-languageCode = "en"
+locale = "en"
 title = "Recipes"
 theme = "phantom"
 
@@ -22,7 +22,6 @@ theme = "phantom"
 
 [markup.goldmark.renderHooks.link]
   # Resolve links like [Cooking chickpeas](cooking-chickpeas.md) to page URLs.
-  # (Hugo >= 0.148; older versions used enableDefault = true.)
   useEmbedded = "fallback"
 
 [params]

@@ -3,7 +3,7 @@
   Returns a slice of pages.
 */ -}}
 {{- $listed := slice -}}
-{{- range site.Data.categories.boxes }}{{ $listed = $listed | append (lower .tag) }}{{ end -}}
+{{- range hugo.Data.categories.boxes }}{{ $listed = $listed | append (lower .tag) }}{{ end -}}
 {{- $pages := slice -}}
 {{- range site.RegularPages -}}
   {{- $inBox := false -}}

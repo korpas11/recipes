@@ -3,7 +3,7 @@
   has pages, plus "Other" while there are pages outside every category.
   Returns a slice of maps: title, description, url, image, count, style.
 */ -}}
-{{- $cfg := site.Data.categories -}}
+{{- $cfg := hugo.Data.categories -}}
 {{- $boxes := slice -}}
 {{- range $c := $cfg.boxes -}}
   {{- with site.GetPage (printf "/tags/%s" (urlize $c.tag)) -}}
