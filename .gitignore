@@ -2,3 +2,5 @@ data.tgz
 test-data
 processed
 *.log
+public
+.hugo_build.lock
