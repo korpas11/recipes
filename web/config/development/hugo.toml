@@ -1,0 +1,4 @@
+# Used only by `hugo server` (the "development" environment), so the
+# terminal shows a clickable http://localhost:1313/ link. Builds with
+# plain `hugo` (the "production" environment) keep baseURL from ../../hugo.toml.
+baseURL = "http://localhost:1313/"
