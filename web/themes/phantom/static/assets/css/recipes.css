@@ -67,3 +67,46 @@ ul.page-list abbr.vegan {
 	text-decoration: none;
 	cursor: help;
 }
+
+/* Printing: Phantom has no print styles, so pages printed at the full
+   desktop size (16pt text, 44pt title, large gaps). Compact them, and
+   leave out the site header, menu, footer and tag links. */
+@page {
+	margin: 1.5cm;
+}
+@media print {
+	body, input, select, textarea {
+		font-size: 11pt;
+		line-height: 1.45;
+	}
+	#header, #menu, #footer, ul.tags {
+		display: none;
+	}
+	#main {
+		padding: 0;
+	}
+	#wrapper > * > .inner {
+		max-width: none;
+		padding: 0;
+	}
+	h1 {
+		font-size: 1.8em;
+		margin-bottom: 0.6em;
+	}
+	h2, h3, h4, h5, h6 {
+		margin: 1.2em 0 0.4em 0;
+		break-after: avoid;   /* keep a heading with what follows it */
+	}
+	p, ul, ol {
+		margin-bottom: 0.8em;
+	}
+	li {
+		break-inside: avoid;
+	}
+	a {
+		border-bottom: 0;
+	}
+	p.updated {
+		margin-top: 1.5em;
+	}
+}
