@@ -36,6 +36,15 @@ strong, b {
 	margin-top: -0.6em;
 }
 
+/* External links in the page text: a small arrow after them. The site's own
+   links are relative, so any link starting with "http" points elsewhere. */
+#main a[href^="http"]::after {
+	content: "\2197";   /* ↗ */
+	margin-left: 0.15em;
+	font-size: 0.75em;
+	color: #777777;
+}
+
 /* Tags under a recipe title. */
 ul.tags {
 	list-style: none;
@@ -136,6 +145,9 @@ ul.page-list abbr.vegan {
 	}
 	a {
 		border-bottom: 0;
+	}
+	#main a[href^="http"]::after {
+		content: none;
 	}
 	p.updated {
 		margin-top: 1.5em;
