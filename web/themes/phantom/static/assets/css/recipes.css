@@ -28,6 +28,14 @@ strong, b {
 	margin-top: 0;
 }
 
+/* Slide-out menu: entries closer together than Phantom's 1em above and below. */
+#menu > .inner > ul > li a {
+	padding: 0.6em 0;
+}
+#menu > .inner > ul > li:first-child {
+	margin-top: -0.6em;
+}
+
 /* Tags under a recipe title. */
 ul.tags {
 	list-style: none;

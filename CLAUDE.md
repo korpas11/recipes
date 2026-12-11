@@ -45,7 +45,11 @@ A clean build prints only `Raw HTML omitted` warnings (from HTML left in tiddler
 
 The site targets recent Hugo (0.172). Removed or deprecated APIs to avoid: `site.Data` (use `hugo.Data`), `languageCode` / `.Language.LanguageCode` (use `locale` / `.Language.Locale`), `renderHooks.link.enableDefault` (use `useEmbedded`). Hugo collapses repeated `warnf` calls that share a format string, so build the message with `printf` first.
 
-`baseURL = "/"` is a placeholder until hosting is decided; `config/development/hugo.toml` sets `http://localhost:1313/` only for `hugo server`. Leaving `baseURL` unset would make Hugo write `https://example.org/` into the feed and sitemap.
+`baseURL = "/"` in `hugo.toml` is only a fallback for local builds: the publishing workflow passes the real address with `--baseURL`, and `config/development/hugo.toml` sets `http://localhost:1313/` for `hugo server`. Leaving `baseURL` unset would make Hugo write `https://example.org/` into the feed and sitemap. The site lives under a subpath (`/recipes/`), so templates must build links with `relURL` / `.RelPermalink`, never a hard-coded leading `/`.
+
+## Publishing
+
+Every push to `main` publishes the site to GitHub Pages at https://korpas11.github.io/recipes/ via `.github/workflows/hugo.yml` (GitHub builds `web/` with `hugo --gc --minify` and deploys `web/public/`; the built site is never committed). Build results are in the repository's Actions tab. `HUGO_VERSION` in the workflow should match the locally used Hugo; update it when upgrading.
 
 ## Working agreements
 
