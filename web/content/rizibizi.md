@@ -1,7 +1,7 @@
 ---
 title: "Rizibizi"
 date: 2025-01-01T01:00:12Z
-lastmod: 2026-12-09T23:53:17Z
+lastmod: 2026-12-10T18:54:28Z
 tags: ["vegan", "side", "hungarian"]
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "Lentil soup with tomato"
 date: 2026-08-16T16:45:54Z
-lastmod: 2026-12-09T23:52:44Z
-tags: ["soup", "vegan"]
+lastmod: 2026-12-10T18:52:15Z
+tags: ["vegan", "soup"]
 ---
 
 ## Ingredients

@@ -1,7 +1,7 @@
 ---
 title: "Miso soup"
 date: 2026-05-16T23:40:35Z
-lastmod: 2026-05-16T23:41:02Z
+lastmod: 2026-12-10T18:52:29Z
 tags: ["soup"]
 ---
 

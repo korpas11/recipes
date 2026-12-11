@@ -1,7 +1,7 @@
 ---
 title: "Cajun spinach artichoke pasta"
 date: 2026-04-21T21:20:39Z
-lastmod: 2026-12-09T23:49:32Z
+lastmod: 2026-12-10T17:34:11Z
 tags: ["vegan", "main"]
 ---
 

@@ -1,8 +1,8 @@
 ---
 title: "Smoked tofu"
 date: 2026-05-09T23:36:40Z
-lastmod: 2026-12-09T23:53:25Z
-tags: ["technique", "vegan"]
+lastmod: 2026-12-10T18:54:51Z
+tags: ["technique", "vegan", "main"]
 ---
 
 ## Ingredients

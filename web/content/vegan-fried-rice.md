@@ -1,7 +1,7 @@
 ---
 title: "Vegan fried rice"
 date: 2026-03-05T23:08:51Z
-lastmod: 2026-12-09T23:54:42Z
+lastmod: 2026-12-11T00:43:24Z
 tags: ["main", "vegan"]
 ---
 

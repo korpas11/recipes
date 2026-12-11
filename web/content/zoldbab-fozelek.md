@@ -1,8 +1,8 @@
 ---
 title: "Zöldbab főzelék"
 date: 2026-06-18T19:32:11Z
-lastmod: 2026-12-09T23:55:15Z
-tags: ["main", "hungarian", "vegan"]
+lastmod: 2026-12-11T00:55:20Z
+tags: ["hungarian", "vegan", "main"]
 ---
 
 Serve it with fried tofu or vegan sausage.

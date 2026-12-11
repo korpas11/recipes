@@ -1,7 +1,7 @@
 ---
 title: "Cooking jasmine rice"
 date: 2026-12-03T03:18:58Z
-lastmod: 2026-12-03T03:20:35Z
+lastmod: 2026-12-11T00:49:22Z
 tags: ["technique", "side"]
 ---
 

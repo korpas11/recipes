@@ -1,7 +1,7 @@
 ---
 title: "Vegan sources"
 date: 2026-02-16T17:25:20Z
-lastmod: 2026-02-16T17:25:42Z
+lastmod: 2026-12-11T00:44:53Z
 tags: ["vegan", "notes"]
 ---
 

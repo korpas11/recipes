@@ -1,7 +1,7 @@
 ---
 title: "Indian Chickpea Rice (Chana Pulao)"
 date: 2026-09-27T20:54:47Z
-lastmod: 2026-09-27T20:55:32Z
+lastmod: 2026-12-10T18:50:16Z
 tags: ["main"]
 ---
 

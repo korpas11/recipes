@@ -1,8 +1,8 @@
 ---
 title: "Jókai bableves"
 date: 2026-03-04T19:02:49Z
-lastmod: 2026-12-09T23:52:04Z
-tags: ["soup", "hungarian"]
+lastmod: 2026-12-11T00:51:53Z
+tags: ["hungarian", "soup"]
 ---
 
 

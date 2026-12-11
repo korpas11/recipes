@@ -1,7 +1,7 @@
 ---
 title: "Creamy gochujang chickpeas and lentils"
 date: 2026-04-06T18:49:13Z
-lastmod: 2026-12-09T23:50:41Z
+lastmod: 2026-12-10T18:05:47Z
 tags: ["vegan", "main"]
 ---
 

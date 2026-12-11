@@ -1,8 +1,8 @@
 ---
-title: "Vegan Pesto"
+title: "Vegan pesto"
 date: 2026-10-19T18:25:16Z
-lastmod: 2026-10-19T20:42:29Z
-tags: ["sauce", "vegan"]
+lastmod: 2026-12-11T00:44:39Z
+tags: ["vegan", "sauce"]
 ---
 
 ## Ingredients

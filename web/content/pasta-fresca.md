@@ -1,7 +1,7 @@
 ---
 title: "Pasta fresca"
 date: 2026-02-18T22:20:23Z
-lastmod: 2026-12-09T23:53:08Z
+lastmod: 2026-12-10T20:51:04Z
 tags: ["main", "vegan"]
 ---
 
@@ -38,11 +38,11 @@ tags: ["main", "vegan"]
 - 2 tbsp extra virgin olive oil, 0.5 cup (120 ml) balsamic vinegar, 2 tsp Dijon mustard, 2 tsp maple syrup, 1 tsp (1 tsp) garlic powder, salt & pepper to taste, 2 tsp dry parsley
 
 Pasta
-1. Prepare pasta in a large pot according to packet instructions. Save 1 cup of pasta water for later.\
+1. Prepare pasta in a large pot according to packet instructions. Save 1 cup of pasta water for later. \
    12 oz (340 g) pasta
 1. While the pasta is boiling, heat olive oil in a large pan on medium-high heat. \
    2 tbsp olive oil
-1. Add sliced onions and gently saute for about 3 minutes until translucent and fragrant. \
+1. Add sliced onions and gently saute for about 3 minutes until translucent and fragrant. 
    2 medium-sized red onion
 1. Next, add garlic & tomatoes and fry for another 5 minutes. \
    8 cloves garlic, 3 cups (500 g) cherry tomatoes
@@ -51,7 +51,7 @@ Pasta
 1. Finally, add vinaigrette & pasta water (to taste).
 1. Add pasta & toss to coat. Add more pasta water if desired & stir again.
 1. To serve, sprinkle with the remaining spinach, fresh basil, and cheese (if desired). \
-   1 cup (30 g) fresh spinach, feta or parmesan, fresh basil
+   1 cup (30 g) fresh spinach, feta or Parmesan, fresh basil
 
 ## Sources
 - [20-Minute Pasta Fresca - Fresh & Easy Italian - My Vegan Minimalist](https://myveganminimalist.com/pasta-fresca/)

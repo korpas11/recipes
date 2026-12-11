@@ -1,8 +1,8 @@
 ---
 title: "Cranberry sauce with red wine"
 date: 2026-11-14T00:37:16Z
-lastmod: 2026-11-14T01:06:46Z
-tags: ["sauce"]
+lastmod: 2026-12-10T18:04:59Z
+tags: ["vegan", "sauce"]
 ---
 
 Yield:10 to 12 servings

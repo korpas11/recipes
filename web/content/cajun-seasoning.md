@@ -1,8 +1,8 @@
 ---
 title: "Cajun seasoning"
 date: 2026-04-21T21:17:58Z
-lastmod: 2026-12-09T23:49:23Z
-tags: ["spice-mix", "vegan"]
+lastmod: 2026-12-10T17:33:50Z
+tags: ["spice-mix"]
 ---
 
 ## Ingredients

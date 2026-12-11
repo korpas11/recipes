@@ -1,7 +1,7 @@
 ---
 title: "Cauliflower tikka masala"
 date: 2026-10-24T17:43:45Z
-lastmod: 2026-10-24T19:28:12Z
+lastmod: 2026-12-10T17:34:26Z
 tags: ["vegan", "main"]
 ---
 

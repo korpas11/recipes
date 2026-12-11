@@ -1,7 +1,7 @@
 ---
 title: "Hummus"
 date: 2026-03-06T23:52:20Z
-lastmod: 2026-12-09T23:51:42Z
+lastmod: 2026-12-10T18:49:56Z
 tags: ["vegan", "cold", "sauce"]
 ---
 

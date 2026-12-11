@@ -1,7 +1,7 @@
 ---
 title: "Párolt vörös káposzta"
 date: 2026-05-09T19:06:53Z
-lastmod: 2026-12-09T23:53:00Z
+lastmod: 2026-12-11T00:53:35Z
 tags: ["vegan", "side", "hungarian"]
 ---
 

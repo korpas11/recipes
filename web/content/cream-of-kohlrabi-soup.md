@@ -1,7 +1,7 @@
 ---
 title: "Cream of kohlrabi soup"
 date: 2026-05-28T19:02:18Z
-lastmod: 2026-12-09T23:50:23Z
+lastmod: 2026-12-10T18:05:14Z
 tags: ["vegan", "soup"]
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Creamy Mexican potato and white bean soup"
 date: 2026-04-19T00:43:56Z
-lastmod: 2026-12-09T23:50:48Z
+lastmod: 2026-12-11T00:48:16Z
 tags: ["vegan", "soup"]
 ---
 

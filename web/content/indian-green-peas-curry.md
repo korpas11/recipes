@@ -1,7 +1,7 @@
 ---
 title: "Indian Green Peas Curry"
 date: 2026-09-25T17:43:42Z
-lastmod: 2026-12-09T23:51:49Z
+lastmod: 2026-12-10T18:50:34Z
 tags: ["vegan", "main"]
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Vegan mapo tofu"
 date: 2026-06-20T02:53:03Z
-lastmod: 2026-12-09T23:54:51Z
+lastmod: 2026-12-11T00:43:42Z
 tags: ["main", "vegan"]
 ---
 

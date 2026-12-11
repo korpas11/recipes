@@ -1,7 +1,7 @@
 ---
 title: "Crispy mushroom sandwich"
 date: 2026-09-25T17:36:05Z
-lastmod: 2026-12-09T23:50:56Z
+lastmod: 2026-12-10T18:22:36Z
 tags: ["main"]
 ---
 

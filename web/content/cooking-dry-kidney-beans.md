@@ -1,8 +1,8 @@
 ---
-title: "Cooking dry Kidney Beans"
+title: "Cooking dry kidney beans"
 date: 2026-04-19T01:51:14Z
-lastmod: 2026-12-09T23:50:05Z
-tags: ["technique", "vegan"]
+lastmod: 2026-12-11T00:48:16Z
+tags: ["technique"]
 ---
 
 ## Ingredients
@@ -16,7 +16,7 @@ tags: ["technique", "vegan"]
 For the best, creamiest, most flavorful beans, **season your bean-soaking water** with one tablespoon of kosher salt per quart (about 15 grams per liter), **rinse the beans** with fresh water before cooking, then add a pinch of **salt to the cooking water** as well.
 
 Source
-: [Should I Salt My Bean-Cooking Water?](https://www.seriouseats.com/salt-beans-cooking-soaking-water-good-or-bad)
+- [Should I Salt My Bean-Cooking Water?](https://www.seriouseats.com/salt-beans-cooking-soaking-water-good-or-bad)
 
 ## Preparation
 

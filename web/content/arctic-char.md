@@ -1,7 +1,7 @@
 ---
 title: "Arctic Char"
 date: 2025-01-01T00:14:18Z
-lastmod: 2026-12-09T23:49:03Z
+lastmod: 2026-12-10T17:33:27Z
 tags: ["main"]
 ---
 

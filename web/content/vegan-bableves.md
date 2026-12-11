@@ -1,7 +1,7 @@
 ---
 title: "Vegán bableves"
 date: 2026-03-06T02:12:22Z
-lastmod: 2026-12-09T23:54:15Z
+lastmod: 2026-12-11T00:54:27Z
 tags: ["vegan", "soup", "hungarian"]
 ---
 
@@ -34,7 +34,7 @@ tags: ["vegan", "soup", "hungarian"]
 ## Cooking
 ### The beans
 
-- [Cooking dry Kidney Beans](cooking-dry-kidney-beans.md)
+- [Cooking dry kidney beans](cooking-dry-kidney-beans.md)
 
 Cooking white beans on the stovetop is a straightforward method that allows you to monitor the beans closely.
 

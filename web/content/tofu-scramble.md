@@ -1,8 +1,8 @@
 ---
 title: "Tofu scramble"
 date: 2026-02-10T23:50:44Z
-lastmod: 2026-12-09T23:54:00Z
-tags: ["breakfast", "vegan"]
+lastmod: 2026-12-10T18:55:34Z
+tags: ["vegan", "breakfast"]
 ---
 
 - [Seriously The Best Tofu Scramble - Rainbow Plant Life](https://rainbowplantlife.com/eggy-tofu-scramble/)

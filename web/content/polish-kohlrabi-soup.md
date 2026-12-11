@@ -1,7 +1,7 @@
 ---
 title: "Polish Kohlrabi Soup"
 date: 2026-05-16T23:41:22Z
-lastmod: 2026-05-16T23:41:39Z
+lastmod: 2026-12-10T18:53:52Z
 tags: ["soup"]
 ---
 

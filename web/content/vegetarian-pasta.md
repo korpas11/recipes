@@ -1,7 +1,7 @@
 ---
-title: "Vegetarian Pasta"
+title: "Vegetarian pasta"
 date: 2026-10-14T01:06:58Z
-lastmod: 2026-10-14T01:07:34Z
+lastmod: 2026-12-11T00:45:30Z
 tags: ["main"]
 ---
 

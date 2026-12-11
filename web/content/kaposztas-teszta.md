@@ -1,8 +1,8 @@
 ---
 title: "Káposztás tészta"
 date: 2026-02-13T22:20:11Z
-lastmod: 2026-12-09T23:52:12Z
-tags: ["vegan", "main", "hungarian"]
+lastmod: 2026-12-11T00:52:35Z
+tags: ["vegan", "hungarian", "main"]
 ---
 
 ## Hozzávalók

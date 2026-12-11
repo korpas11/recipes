@@ -1,8 +1,8 @@
 ---
 title: "Gombapaprikás"
 date: 2023-07-05T19:15:24Z
-lastmod: 2026-12-09T23:51:19Z
-tags: ["main", "hungarian"]
+lastmod: 2026-12-11T00:50:56Z
+tags: ["hungarian", "main"]
 ---
 
 ## Szokványos verzió

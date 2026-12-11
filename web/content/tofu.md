@@ -1,7 +1,7 @@
 ---
 title: "Tofu"
 date: 2026-03-07T23:48:25Z
-lastmod: 2026-12-09T23:53:53Z
+lastmod: 2026-12-10T18:55:51Z
 tags: ["technique", "vegan"]
 ---
 

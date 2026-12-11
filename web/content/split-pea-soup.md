@@ -1,7 +1,7 @@
 ---
 title: "Split pea soup"
 date: 2026-03-18T14:21:39Z
-lastmod: 2026-12-09T23:53:33Z
+lastmod: 2026-12-10T18:55:05Z
 tags: ["vegan", "soup"]
 ---
 
