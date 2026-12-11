@@ -47,6 +47,16 @@ ul.tags a {
 	font-size: 0.8em;
 }
 
+/* Less space below headings than Phantom's 2em, for level 2
+   ("## Ingredients") and level 3 ("### Spices"). The visible gap also
+   includes fixed line spacing, so it shrinks less than the margin does. */
+h2 {
+	margin-bottom: 1.2em;
+}
+h3 {
+	margin-bottom: 0.8em;
+}
+
 /* Nested lists: Phantom gives every list a filled bullet and a 2em gap
    after it, nested ones included. Use hollow/square bullets for deeper
    levels and no gap after a nested list. */
