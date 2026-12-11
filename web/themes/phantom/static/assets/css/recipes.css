@@ -47,6 +47,19 @@ ul.tags a {
 	font-size: 0.8em;
 }
 
+/* Nested lists: Phantom gives every list a filled bullet and a 2em gap
+   after it, nested ones included. Use hollow/square bullets for deeper
+   levels and no gap after a nested list. */
+ul ul, ul ol, ol ul, ol ol {
+	margin-bottom: 0;
+}
+ul ul {
+	list-style: circle;
+}
+ul ul ul {
+	list-style: square;
+}
+
 /* Alphabetical page lists. */
 ul.page-list li {
 	padding-left: 0.25em;
