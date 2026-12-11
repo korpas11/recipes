@@ -1,8 +1,8 @@
 /* Recipe-site additions on top of Phantom's main.css. */
 
-/* Load the regular (400) weight too; Phantom only loads 300/700/900.
+/* Load the regular (400) and semibold (600) weights too; Phantom only loads 300/700/900.
    (@import must stay at the top of the file.) */
-@import url("https://fonts.googleapis.com/css?family=Source+Sans+Pro:400&display=swap");
+@import url("https://fonts.googleapis.com/css?family=Source+Sans+Pro:400,600&display=swap");
 
 /* Body text: darker than Phantom's #585858, and regular instead of its
    light (300) weight. */
@@ -13,6 +13,11 @@ body, input, select, textarea {
 a {
 	color: #333333;
 	border-bottom-color: rgba(51, 51, 51, 0.5);
+}
+
+/* Bold text: Semibold (600) instead of Phantom's Black (900). */
+strong, b {
+	font-weight: 600;
 }
 
 /* Footer: only the copyright line remains (no contact form). */
