@@ -1,8 +1,8 @@
 ---
 title: "Chickpea salad"
 date: 2026-09-25T17:30:50Z
-lastmod: 2026-12-10T17:34:42Z
-tags: ["vegan", "salad"]
+lastmod: 2026-12-12T19:57:43Z
+tags: ["vegan", "salad", "favorite"]
 ---
 
 ## Ingredients
