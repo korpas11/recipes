@@ -1,8 +1,8 @@
 ---
 title: "Cajun seasoning"
 date: 2026-04-21T21:17:58Z
-lastmod: 2026-12-11T00:57:19Z
-tags: ["spice-mix", "vegan"]
+lastmod: 2026-12-12T17:11:27Z
+tags: ["spice-mix"]
 ---
 
 ## Ingredients
@@ -15,6 +15,9 @@ tags: ["spice-mix", "vegan"]
 - 2 **tea**spoons black pepper
 - 1 1/2 to 2 **tea**spoons cayenne pepper
 
-# Preparation
+## Preparation
 
 Mix and store in airtight container.
+
+## Used in
+- [Cajun spinach artichoke pasta](cajun-spinach-artichoke-pasta.md)

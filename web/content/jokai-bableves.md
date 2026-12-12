@@ -1,7 +1,7 @@
 ---
 title: "Jókai bableves"
 date: 2026-03-04T19:02:49Z
-lastmod: 2026-12-11T00:51:53Z
+lastmod: 2026-12-12T17:53:29Z
 tags: ["hungarian", "soup"]
 ---
 
@@ -10,7 +10,7 @@ tags: ["hungarian", "soup"]
 
 - 250 grams dry pinto beans
 - 1 kg smoked pork knuckle
-- 3 tbsp zsír ((or lard/ pork drippings))
+- 3 tbsp zsír (or lard/ pork drippings)
 - 1 large onion (very finely chopped)
 - 2 carrots (peeled and chopped)
 - 2 parsnips (peeled and chopped)

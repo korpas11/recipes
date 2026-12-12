@@ -1,8 +1,8 @@
 ---
 title: "Curry powder"
 date: 2026-08-16T16:58:11Z
-lastmod: 2026-12-10T18:47:59Z
-tags: ["spice-mix", "vegan"]
+lastmod: 2026-12-12T17:52:15Z
+tags: ["spice-mix"]
 ---
 
 ## Ingredients
