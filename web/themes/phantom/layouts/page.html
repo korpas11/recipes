@@ -1,12 +1,16 @@
 {{ define "main" }}
 <h1>{{ .Title }}</h1>
-{{- with .GetTerms "tags" }}
-<ul class="tags">
-	{{- range . }}
-	<li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>
+<div class="page-meta">
+	{{- with .GetTerms "tags" }}
+	<ul class="tags">
+		{{- range . }}
+		<li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>
+		{{- end }}
+	</ul>
 	{{- end }}
-</ul>
-{{- end }}
+	<button type="button" class="wake-lock" aria-pressed="false" hidden>Keep screen on</button>
+</div>
 {{ .Content }}
 <p class="updated">Last updated {{ .Lastmod | time.Format ":date_long" }}</p>
+{{ partial "wake-lock.html" . }}
 {{ end }}

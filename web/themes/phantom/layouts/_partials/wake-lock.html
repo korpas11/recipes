@@ -1,0 +1,54 @@
+{{- /*
+  "Keep screen on" toggle for recipe pages (the button.wake-lock in page.html),
+  using the Screen Wake Lock API. The button stays hidden in browsers without
+  the API. The browser drops the lock whenever the page is hidden (another
+  app or tab, screen locked), so it is requested again when the page comes
+  back while the toggle is on. It is off on every page load.
+*/ -}}
+<script>
+(function () {
+	var button = document.querySelector('button.wake-lock');
+	if (!button || !('wakeLock' in navigator)) return;
+
+	var wanted = false;   // the toggle is on
+	var lock = null;      // the active WakeLockSentinel, if any
+
+	function show() {
+		button.setAttribute('aria-pressed', wanted ? 'true' : 'false');
+	}
+
+	async function acquire() {
+		try {
+			var sentinel = await navigator.wakeLock.request('screen');
+			sentinel.addEventListener('release', function () {
+				if (lock === sentinel) lock = null;
+			});
+			if (wanted) {
+				lock = sentinel;
+			} else {
+				sentinel.release();   // switched off while the request was pending
+			}
+		} catch (e) {
+			// Refused, e.g. by a battery saver: show the toggle as off.
+			wanted = false;
+			show();
+		}
+	}
+
+	button.addEventListener('click', function () {
+		wanted = !wanted;
+		show();
+		if (wanted) {
+			acquire();
+		} else if (lock) {
+			lock.release();
+		}
+	});
+
+	document.addEventListener('visibilitychange', function () {
+		if (wanted && !lock && document.visibilityState === 'visible') acquire();
+	});
+
+	button.hidden = false;
+})();
+</script>

@@ -45,11 +45,22 @@ strong, b {
 	color: #777777;
 }
 
+/* Under a recipe title: the tags, and the "Keep screen on" toggle at the
+   right (below the tags when the line is full). */
+.page-meta {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	align-items: flex-start;
+	column-gap: 1em;
+	margin: -1em 0 2em 0;
+}
+
 /* Tags under a recipe title. */
 ul.tags {
 	list-style: none;
 	padding: 0;
-	margin: -1em 0 2em 0;
+	margin: 0;
 }
 ul.tags li {
 	display: inline-block;
@@ -62,6 +73,40 @@ ul.tags a {
 	border: solid 1px #c9c9c9;
 	border-radius: 1em;
 	font-size: 0.8em;
+}
+
+/* "Keep screen on" toggle (_partials/wake-lock.html): a pill like the tags
+   instead of Phantom's large uppercase button; filled while it is on. The
+   !important rules outweigh Phantom's own !important button colours. */
+button.wake-lock {
+	height: auto;
+	margin: 0 0 0.5em 0;
+	padding: 0.1em 0.8em;
+	border: solid 1px #c9c9c9;
+	border-radius: 1em;
+	box-shadow: none;
+	color: #333333 !important;
+	font-size: 0.8em;
+	font-weight: 400;
+	letter-spacing: normal;
+	line-height: inherit;
+	text-transform: none;
+}
+button.wake-lock[hidden] {
+	display: none;
+}
+button.wake-lock:hover {
+	border-color: #f2849e;
+	box-shadow: none;
+	color: #f2849e !important;
+}
+button.wake-lock[aria-pressed="true"] {
+	background-color: #333333;
+	border-color: #333333;
+	color: #ffffff !important;
+}
+button.wake-lock[aria-pressed="true"]::before {
+	content: "\2713\00a0";   /* ✓ and a no-break space */
 }
 
 /* Less space below headings than Phantom's 2em, for level 2
@@ -143,7 +188,7 @@ ul.page-list abbr.vegan {
 		font-size: 11pt;
 		line-height: 1.45;
 	}
-	#header, #menu, #footer, ul.tags {
+	#header, #menu, #footer, .page-meta {
 		display: none;
 	}
 	#main {
