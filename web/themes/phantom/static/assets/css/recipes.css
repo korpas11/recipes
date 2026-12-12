@@ -108,6 +108,30 @@ ul.page-list abbr.vegan {
 	cursor: help;
 }
 
+/* Front-page boxes on devices that can't hover (phones, tablets): show the
+   photo the way desktop hover does (dark 35% layer instead of the 80%
+   colour layer, no X lines, description visible), and no zoom on tap.
+   Phantom's own touch handling relies on browser sniffing that misses iPads,
+   so this uses the media query instead. The coloured layer needs the
+   [class^="style"] selector to outweigh Phantom's .styleN rules. */
+@media (hover: none) {
+	.tiles article > .image,
+	body:not(.is-touch) .tiles article:hover > .image {
+		transform: none;
+	}
+	.tiles article[class^="style"] > .image:before {
+		background-color: #333333;
+		opacity: 0.35;
+	}
+	.tiles article > .image:after {
+		opacity: 0;
+	}
+	.tiles article > a .content {
+		max-height: 15em;
+		opacity: 1;
+	}
+}
+
 /* Printing: Phantom has no print styles, so pages printed at the full
    desktop size (16pt text, 44pt title, large gaps). Compact them, and
    leave out the site header, menu, footer and tag links. */
