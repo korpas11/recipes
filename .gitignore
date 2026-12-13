@@ -4,3 +4,5 @@ processed
 *.log
 public
 .hugo_build.lock
+tw2hugo.sh
+hugo-serve.sh
