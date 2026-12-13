@@ -1,8 +1,9 @@
 ---
 title: "Creamy Mexican potato and white bean soup"
 date: 2026-04-19T00:43:56Z
-lastmod: 2026-12-12T19:46:17Z
+lastmod: 2026-12-13T19:51:29Z
 tags: ["vegan", "soup", "favorite"]
+rating: 5
 ---
 
 Very tasty.  Serves 6-8 people.

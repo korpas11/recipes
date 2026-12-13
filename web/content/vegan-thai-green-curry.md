@@ -1,8 +1,9 @@
 ---
 title: "Vegan Thai green curry"
 date: 2026-05-16T21:07:55Z
-lastmod: 2026-12-12T19:45:52Z
+lastmod: 2026-12-13T19:45:58Z
 tags: ["vegan", "main", "favorite"]
+rating: 5
 ---
 
 **Vegan Thai green curry**

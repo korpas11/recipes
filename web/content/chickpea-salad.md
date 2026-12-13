@@ -1,8 +1,9 @@
 ---
 title: "Chickpea salad"
 date: 2026-09-25T17:30:50Z
-lastmod: 2026-12-12T19:57:43Z
+lastmod: 2026-12-13T19:46:10Z
 tags: ["vegan", "salad", "favorite"]
+rating: 5
 ---
 
 ## Ingredients
