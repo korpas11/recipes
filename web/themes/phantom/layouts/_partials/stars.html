@@ -1,0 +1,19 @@
+{{- /*
+  Star rating of a page, from front matter `rating: 1` ... `rating: 5`
+  (tw2hugo.py turns the TiddlyWiki tags stars:1 ... stars:5 into it).
+  Context: dict "page" and "full": true on the recipe page itself (all five
+  stars, unfilled ones in grey, and a warning for a bad value), false in
+  lists (only the filled stars). Prints nothing for unrated pages.
+*/ -}}
+{{- with .page.Params.rating -}}
+  {{- $r := int . -}}
+  {{- if and (ge $r 1) (le $r 5) -}}
+    {{- $label := printf "%d of 5 stars" $r -}}
+    <span class="stars" role="img" aria-label="{{ $label }}" title="{{ $label }}">
+      {{- strings.Repeat $r "★" -}}
+      {{- if and $.full (lt $r 5) }}<span class="off">{{ strings.Repeat (sub 5 $r) "★" }}</span>{{ end -}}
+    </span>
+  {{- else if $.full -}}
+    {{- warnf (printf "%s: rating %v is not 1 to 5, no stars shown" $.page.File.Path .) -}}
+  {{- end -}}
+{{- end -}}

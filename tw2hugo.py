@@ -7,6 +7,9 @@ Usage:
     tw2hugo.py INPUT_DIR OUTPUT_DIR [--tag cooking] [--log tw2hugo.log]
                                     [--force] [--dry-run]
 
+A tag stars:1 ... stars:5 becomes the front matter field "rating: N" (shown as
+stars on the site) instead of an ordinary tag.
+
 Internal TiddlyWiki links ([[Title]], [[text|Title]], [text](#Title)) are
 converted to plain Markdown links ([text](slug.md)) when the target tiddler is
 part of the same export; other links and {{transclusions}} are left as-is.
@@ -28,6 +31,8 @@ from urllib.parse import unquote
 # Fields consumed or discarded rather than passed through.
 HANDLED_FIELDS = {"title", "tags", "created", "modified"}
 DROPPED_FIELDS = {"type", "revision", "bag"}
+
+STAR_TAG_RE = re.compile(r"stars:([1-5])")
 
 TW_LIST_RE = re.compile(r"\[\[(.*?)\]\]|(\S+)")
 
@@ -195,7 +200,24 @@ def yaml_str(s):
     return '"' + "".join(out) + '"'
 
 
-def build_front_matter(fields, tag):
+def split_rating(tags, where, warn):
+    """Take the stars:1 ... stars:5 tag out of tags; return (rating or None, other tags)."""
+    rating, rest = None, []
+    for t in tags:
+        m = STAR_TAG_RE.fullmatch(t)
+        if m:
+            if rating is None:
+                rating = int(m.group(1))
+            else:
+                warn(f"{where}: more than one star tag, using stars:{rating} and ignoring '{t}'")
+            continue
+        if t.startswith("stars:"):
+            warn(f"{where}: '{t}' is not stars:1 to stars:5, kept as an ordinary tag")
+        rest.append(t)
+    return rating, rest
+
+
+def build_front_matter(fields, tag, where, warn):
     lines = ["---", f"title: {yaml_str(fields['title'])}"]
 
     date = tw_date_to_iso(fields.get("created"))
@@ -206,10 +228,16 @@ def build_front_matter(fields, tag):
         lines.append(f"lastmod: {lastmod}")
 
     tags = [t for t in parse_tw_list(fields.get("tags", "")) if t != tag]
+    rating, tags = split_rating(tags, where, warn)
     lines.append(f"tags: [{', '.join(yaml_str(t) for t in tags)}]")
+    if rating is not None:
+        lines.append(f"rating: {rating}")
 
     for name, value in fields.items():
         if name in HANDLED_FIELDS or name in DROPPED_FIELDS:
+            continue
+        if name == "rating" and rating is not None:
+            warn(f"{where}: has both a star tag and a 'rating' field; the field is left out")
             continue
         lines.append(f"{name}: {yaml_str(value)}")
 
@@ -313,14 +341,15 @@ def main():
     for md_path, fields, slug in selected:
         body = md_path.read_text(encoding="utf-8")
         body, converted, unresolved, transclusions = convert_links(body, title_map)
-        content = build_front_matter(fields, args.tag) + "\n" + body
+        where = str(md_path.relative_to(args.input_dir))
+        content = build_front_matter(fields, args.tag, where, warn) + "\n" + body
         if not content.endswith("\n"):
             content += "\n"
 
         out_path = args.output_dir / f"{slug}.md"
         results.append({
             "out": out_path.name,
-            "src": str(md_path.relative_to(args.input_dir)),
+            "src": where,
             "html": find_raw_html(body),
             "converted": converted,
             "unresolved": unresolved,

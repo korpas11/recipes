@@ -1,6 +1,7 @@
 {{- /*
   Alphabetical list of pages, with a "v" after the vegan ones (pages tagged
-  `vegan`); the mark is left out on the Vegan category page itself.
+  `vegan`; left out on the Vegan category page itself), then the star
+  rating, if any.
   Context: dict "pages" (a page collection) and "page" (the current page).
 */ -}}
 {{- $vegan := site.GetPage "/tags/vegan" -}}
@@ -9,6 +10,7 @@
 	{{- range sort .pages "Title" }}
 	<li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
 		{{- if and $mark (in $vegan.Pages .) }} <abbr class="vegan" title="Vegan">v</abbr>{{ end -}}
+		{{- with partial "stars.html" (dict "page" . "full" false) }} {{ . }}{{ end -}}
 	</li>
 	{{- end }}
 </ul>

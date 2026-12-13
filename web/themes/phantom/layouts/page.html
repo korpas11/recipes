@@ -1,6 +1,7 @@
 {{ define "main" }}
 <h1>{{ .Title }}</h1>
 <div class="page-meta">
+	{{- partial "stars.html" (dict "page" . "full" true) }}
 	{{- with .GetTerms "tags" }}
 	<ul class="tags">
 		{{- range . }}

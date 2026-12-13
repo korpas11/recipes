@@ -45,15 +45,34 @@ strong, b {
 	color: #777777;
 }
 
-/* Under a recipe title: the tags, and the "Keep screen on" toggle at the
-   right (below the tags when the line is full). */
+/* Under a recipe title: the star rating, the tags, and the "Keep screen on"
+   toggle at the right (below the rest when the line is full). */
 .page-meta {
 	display: flex;
 	flex-wrap: wrap;
-	justify-content: space-between;
 	align-items: flex-start;
 	column-gap: 1em;
 	margin: -1em 0 2em 0;
+}
+
+/* Star rating (_partials/stars.html): gold filled stars, grey unfilled ones
+   (recipe page only). */
+.stars {
+	color: #d4a62a;
+	letter-spacing: 0.05em;
+	white-space: nowrap;
+	cursor: default;
+}
+.stars .off {
+	color: #d6d6d6;
+}
+.page-meta .stars {
+	margin-bottom: 0.5em;
+	font-size: 1.1em;
+	line-height: 1.4;
+}
+ul.page-list .stars {
+	font-size: 0.8em;
 }
 
 /* Tags under a recipe title. */
@@ -80,7 +99,7 @@ ul.tags a {
    !important rules outweigh Phantom's own !important button colours. */
 button.wake-lock {
 	height: auto;
-	margin: 0 0 0.5em 0;
+	margin: 0 0 0.5em auto;   /* auto: pushed to the right end of .page-meta */
 	padding: 0.1em 0.8em;
 	border: solid 1px #c9c9c9;
 	border-radius: 1em;
