@@ -1,9 +1,9 @@
 ---
 title: "Vegan feta"
 date: 2026-02-26T01:29:01Z
-lastmod: 2026-12-13T19:45:11Z
+lastmod: 2026-12-14T00:32:43Z
 tags: ["vegan", "technique"]
-rating: 1
+rating: 3
 ---
 
 ## Ingredients
